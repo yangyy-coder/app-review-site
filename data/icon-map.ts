@@ -1,0 +1,128 @@
+export const iconMap: Record<string, string> = {
+  "com.whatsapp":
+    "https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg",
+  "org.telegram.messenger":
+    "https://upload.wikimedia.org/wikipedia/commons/8/82/Telegram_logo.svg",
+  "com.zangi.android":
+    "https://zangi.com/wp-content/uploads/2023/03/cropped-zangi-logo-192x192.png",
+  "com.google.android.youtube":
+    "https://upload.wikimedia.org/wikipedia/commons/b/b8/YouTube_Logo_2017.svg",
+  "com.instagram.android":
+    "https://upload.wikimedia.org/wikipedia/commons/e/e7/Instagram_logo_2016.svg",
+  "com.zhiliaoapp.musically":
+    "https://upload.wikimedia.org/wikipedia/en/a/a9/TikTok_logo.svg",
+  "com.facebook.katana":
+    "https://upload.wikimedia.org/wikipedia/commons/0/05/Facebook_Logo_%282019%29.png",
+  "com.facebook.orca":
+    "https://upload.wikimedia.org/wikipedia/commons/b/be/Facebook_Messenger_logo_2020.svg",
+  "com.snapchat.android":
+    "https://upload.wikimedia.org/wikipedia/en/c/c4/Snapchat_logo.svg",
+  "com.discord":
+    "https://upload.wikimedia.org/wikipedia/en/9/98/Discord_logo.svg",
+  "com.reddit.frontpage":
+    "https://upload.wikimedia.org/wikipedia/en/b/bd/Reddit_Logo_Icon.svg",
+  "com.pinterest":
+    "https://upload.wikimedia.org/wikipedia/commons/0/08/Pinterest-logo.png",
+  "com.twitter.android":
+    "https://upload.wikimedia.org/wikipedia/commons/5/53/X_logo_2023_original.svg",
+  "com.linkedin.android":
+    "https://upload.wikimedia.org/wikipedia/commons/c/ca/LinkedIn_logo_initials.png",
+
+  "com.spotify.music":
+    "https://upload.wikimedia.org/wikipedia/commons/1/19/Spotify_logo_without_text.svg",
+  "com.netflix.mediaclient":
+    "https://upload.wikimedia.org/wikipedia/commons/0/08/Netflix_2015_logo.svg",
+  "com.google.android.apps.youtube.music":
+    "https://upload.wikimedia.org/wikipedia/commons/6/6a/Youtube_Music_icon.svg",
+  "com.amazon.avod.thirdpartyclient":
+    "https://upload.wikimedia.org/wikipedia/commons/f/f1/Prime_Video.png",
+  "tv.twitch.android.app":
+    "https://upload.wikimedia.org/wikipedia/commons/c/c6/Twitch_logo_%282019%29.svg",
+
+  "com.google.android.gm":
+    "https://ssl.gstatic.com/ui/v1/icons/mail/rfr/gmail.ico",
+  "com.google.android.apps.meetings":
+    "https://upload.wikimedia.org/wikipedia/commons/9/9b/Google_Meet_icon_%282020%29.svg",
+  "us.zoom.videomeetings": "https://st1.zoom.us/zoom.ico",
+  "com.microsoft.teams":
+    "https://upload.wikimedia.org/wikipedia/commons/4/4e/Microsoft_Office_Teams_%282018%E2%80%93present%29.svg",
+  "com.skype.raider":
+    "https://upload.wikimedia.org/wikipedia/commons/e/ec/Skype_logo.svg",
+
+  "com.google.android.apps.docs":
+    "https://upload.wikimedia.org/wikipedia/commons/5/59/Google_Docs_2020_Logo.svg",
+  "com.google.android.apps.docs.editors.sheets":
+    "https://upload.wikimedia.org/wikipedia/commons/f/fb/Google_Sheets_2020_Logo.svg",
+  "com.google.android.apps.docs.editors.slides":
+    "https://upload.wikimedia.org/wikipedia/commons/d/dd/Google_Slides_2020_Logo.svg",
+  "com.google.android.keep":
+    "https://upload.wikimedia.org/wikipedia/commons/1/13/Google_Keep_icon_%282020%29.svg",
+  "com.evernote":
+    "https://upload.wikimedia.org/wikipedia/commons/4/45/Evernote_icon_2018.svg",
+  "com.microsoft.office.word":
+    "https://upload.wikimedia.org/wikipedia/commons/f/fb/Microsoft_Office_Word_%282019-present%29.svg",
+  "com.microsoft.office.excel":
+    "https://upload.wikimedia.org/wikipedia/commons/7/7f/Microsoft_Office_Excel_%282019-present%29.svg",
+  "com.microsoft.office.powerpoint":
+    "https://upload.wikimedia.org/wikipedia/commons/7/76/Microsoft_Office_PowerPoint_%282019-present%29.svg",
+
+  "com.google.android.apps.maps":
+    "https://upload.wikimedia.org/wikipedia/commons/a/a9/Google_Maps_icon_%282020%29.svg",
+  "com.ubercab":
+    "https://upload.wikimedia.org/wikipedia/commons/c/cc/Uber_logo_2018.png",
+  "me.lyft.android":
+    "https://upload.wikimedia.org/wikipedia/commons/a/a0/Lyft_logo.svg",
+  "com.waze":
+    "https://upload.wikimedia.org/wikipedia/commons/2/2f/Waze_logo.svg",
+
+  "com.cashapp.android":
+    "https://upload.wikimedia.org/wikipedia/commons/c/c2/Cash_App_logo.svg",
+  "com.zellepay.zelle":
+    "https://upload.wikimedia.org/wikipedia/commons/9/95/Zelle_logo.svg",
+  "com.paypal.android.p2pmobile":
+    "https://upload.wikimedia.org/wikipedia/commons/b/b5/PayPal.svg",
+  "com.venmo":
+    "https://upload.wikimedia.org/wikipedia/commons/8/84/Venmo_logo.png",
+  "com.coinbase.android":
+    "https://upload.wikimedia.org/wikipedia/commons/1/1a/Coinbase.svg",
+
+  "com.duolingo":
+    "https://upload.wikimedia.org/wikipedia/commons/6/6c/Duolingo_logo.svg",
+  "org.khanacademy.android":
+    "https://upload.wikimedia.org/wikipedia/commons/e/e3/Khan_Academy_logo.svg",
+  "com.udemy.android":
+    "https://upload.wikimedia.org/wikipedia/commons/e/e3/Udemy_logo.svg",
+  "com.coursera.android":
+    "https://upload.wikimedia.org/wikipedia/commons/9/97/Coursera-Logo_600x600.svg",
+
+  "com.amazon.mShop.android.shopping":
+    "https://upload.wikimedia.org/wikipedia/commons/a/a9/Amazon_logo.svg",
+  "com.temu.buy":
+    "https://upload.wikimedia.org/wikipedia/commons/8/89/Temu_logo.svg",
+  "com.offerup":
+    "https://upload.wikimedia.org/wikipedia/commons/6/67/OfferUp_logo.png",
+  "com.contextlogic.wish":
+    "https://upload.wikimedia.org/wikipedia/commons/b/bc/Wish_Shopping_Logo.png",
+
+  "com.roblox.client":
+    "https://upload.wikimedia.org/wikipedia/commons/0/0d/Roblox_logo_2022.svg",
+  "com.supercell.clashroyale":
+    "https://upload.wikimedia.org/wikipedia/en/0/05/Clash_Royale_Logo.png",
+  "com.mojang.minecraftpe":
+    "https://upload.wikimedia.org/wikipedia/en/5/51/Minecraft_cover.png",
+  "com.nianticlabs.pokemongo":
+    "https://upload.wikimedia.org/wikipedia/en/7/77/Pok%C3%A9mon_GO_logo.svg",
+  "com.king.candycrushsaga":
+    "https://upload.wikimedia.org/wikipedia/en/7/70/Candy_Crush_Saga_logo.png",
+
+  "com.google.android.apps.photos":
+    "https://upload.wikimedia.org/wikipedia/commons/1/16/Google_Photos_icon_%282020%29.svg",
+  "com.adobe.reader":
+    "https://upload.wikimedia.org/wikipedia/commons/6/65/Adobe_Reader_XI_icon.png",
+  "com.canva.editor":
+    "https://upload.wikimedia.org/wikipedia/commons/0/08/Canva_icon_2021.svg",
+  "com.microsoft.emmx":
+    "https://upload.wikimedia.org/wikipedia/commons/9/98/Microsoft_Edge_logo_%282019%29.svg",
+  "com.android.chrome":
+    "https://upload.wikimedia.org/wikipedia/commons/8/87/Google_Chrome_icon_%282011%29.png",
+};
